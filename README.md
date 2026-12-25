@@ -1,16 +1,21 @@
-## Hi there 👋
+# Greetings, I'm WaltersSharon96 🍕
 
-<!--
-**WaltersSharon96/WaltersSharon96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · Python, Go & Rust
 
-Here are some ideas to get you started:
+- 🔭 Currently building my dotfiles
+- 📍 Based in Linz
+- ⚡ I think naming things is the hard part.
+- `TypeScript & Node.js`
+- `Python & Django`
+- `SQL & PostgreSQL`
+- `Perl`
+- `Elixir`
+- `Kotlin & Android`
+- Estonian & Dutch speaker
+- Enjoys astronomy and fermentation
+- A firm believer in good documentation
+- side projects
+- CSS
+- clean code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Cheers!_
